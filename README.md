@@ -8,21 +8,6 @@ The project evaluates Danish regions using salary, employment and demographic in
 
 ![Architecture](images/architecture.png)
 
-```text
-Statistics Denmark API
-            ↓
-     Data Extraction
-        (Python)
-            ↓
-      Data Cleaning
-        (pandas)
-            ↓
-     Data Modelling
-      (Star Schema)
-            ↓
- KPI & Score Calculation
-            ↓
-        Power BI
 ```
 
 The solution retrieves official Danish statistics through the Statistics Denmark API, prepares and transforms the data in Python, calculates business KPIs, and delivers interactive analytics through Power BI.
